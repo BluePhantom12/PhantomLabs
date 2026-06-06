@@ -1,0 +1,58 @@
+Building Better Tools for Game Developers
+
+Phantom Labs is an independent software development project focused on creating powerful, affordable, and practical tools for Unity and Unreal Engine developers.
+
+Our goal is simple: provide developers with the insights, optimization tools, and workflow improvements typically found in expensive enterprise solutions while keeping them accessible to solo developers, hobbyists, and small studios.
+
+Our Mission
+
+Modern game development involves increasingly complex projects, large asset libraries, and demanding performance requirements. Many existing solutions are either fragmented across multiple tools or priced beyond the reach of independent creators.
+
+Phantom Labs aims to bridge that gap by developing professional-grade utilities that help developers:
+
+Improve project organization
+Analyze project health and performance
+Identify optimization opportunities
+Streamline development workflows
+Reduce technical overhead
+Increase productivity inside the editor
+Current Projects
+Phantom MCC (Master Control Center)
+
+A centralized development dashboard for Unity that provides project diagnostics, hierarchy analysis, object scanning, asset visualization, project statistics, and workflow management tools through a single interface.
+
+Current modules include:
+
+Dashboard
+Hierarchy Radar
+Object Scanner
+Asset Graph
+Render Lab
+Memory Explorer
+Project Diagnostics
+Future Development
+
+Phantom Labs is actively researching and developing additional tools focused on:
+
+Project optimization
+Workflow automation
+Asset management
+Scene analysis
+Performance diagnostics
+Development productivity
+Unreal Engine support
+AI-assisted development systems
+Design Philosophy
+
+Every Phantom Labs product is developed around four core principles:
+
+Performance First
+Practical Functionality
+Affordable Pricing
+Developer-Focused Design
+
+We believe powerful development tools should be accessible to everyone, not just large studios with enterprise budgets.
+
+Contact & Support
+
+For updates, support, and future releases, follow the Phantom Labs project and repository.
